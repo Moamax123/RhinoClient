@@ -43,7 +43,12 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 - **HUD:** move and resize every element, with your own colors
 - **Waypoints:** press B to add one and M for the list, saved per world and server
 - **Profiles:** save your setup, share it as text or start with a preset
-- **Cosmetics:** capes, wings, hats and auras, paid with free daily coins. There is no real-money shop.
+- **Cosmetics:** capes, wings, hats, auras and trails, paid with free daily coins. The shop also works when the RhinoClient server is offline. There is no real-money shop.
+- **Friends and chat:** add friends by name, see who is playing and write to them
+- **Play together:** invite friends into your singleplayer world, no router setup needed
+- **RhinoClient badge:** the logo in the tab list and next to names shows who else uses RhinoClient, and you see their cosmetics
+- **Rhino+:** ask the owner for it in the game, it is free. It adds a badge with a plus, animated name colors, 10 extra cosmetics, particle effects and double daily coins
+- **Switch account:** change between your Microsoft accounts from the title screen, Minecraft restarts for it
 - **Restyled menus:** title screen, inventories and options in the Rhino look
 
 | Rhino menu | Title screen |
@@ -109,11 +114,19 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - The Bedrock add-on search goes through the RhinoClient server or opens the CurseForge website.
 - The Bedrock HUD only reads the keys it needs while Bedrock is in front. Key presses are not saved or sent anywhere.
 
-**Shop server:** Coins and cosmetics are stored on the RhinoClient server, which is reached through Cloudflare.
+**Shop server:** Coins and cosmetics are stored on your computer. When the RhinoClient server is online, the launcher syncs them with it through Cloudflare. Codes work without it.
 
-- When you start the game, the mod signs in there. Mojang confirms your account, your password and Minecraft access token are never sent to the server.
+- When you start the game, RhinoClient signs you in there. Mojang confirms your account, your password and Minecraft access token are never sent to the server.
 - The server stores your Minecraft account ID and name, coins, the days you play in a row, purchases, worn cosmetics, redeemed codes and a log of recent shop activity.
-- To show the cosmetics of other players, the mod asks the server about the account IDs of players near you. You can turn this off with the module "Others' cosmetics".
+- To show the cosmetics of other players, RhinoClient asks the server about the account IDs of players near you. You can turn this off with the module "Others' cosmetics".
+
+**Friends, chat, codes, shared worlds and badge:** these use a small RhinoClient service at Cloudflare. It proves your account with a key signed by Mojang and never sees your password or access token.
+
+- It stores your Minecraft account ID, friends, requests, worn cosmetics, when you last played and the last 200 messages per friend for up to 30 days.
+- The chat is not end-to-end encrypted, so the operator of the service could read it. Removing a friend deletes the chat.
+- It also remembers which codes you redeemed, who has Rhino+ and their name style, open Rhino+ requests with their message, and the account IDs of players who get a personal discount.
+- When you invite a friend into your world, your two computers connect directly and learn each other's IP address. If that fails, the connection goes through the service. Only friends you invite can join this way. Minecraft also opens the world to players in your local network.
+- Other RhinoClient players can see whether you are playing and whether you have Rhino+. Turn off the module "Friends and chat" to disconnect.
 
 ## Contact
 
