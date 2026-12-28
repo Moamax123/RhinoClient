@@ -4,11 +4,25 @@
 
 <p align="center">A launcher and in-game client for Minecraft: Java Edition on Windows, macOS and Linux.<br>Now with Bedrock Edition on Windows.</p>
 
-<p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
+<p align="center"><a href="#installation"><b>Download RhinoClient</b></a></p>
 
-<p align="center"><a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
+<p align="center"><a href="#new-in-130">New in 1.3.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
 
 ![Home screen of RhinoClient](images/home.png)
+
+## New in 1.3.0
+
+Bedrock Edition gets much closer to Java Edition:
+
+| F3 menu like in Java Edition | Zoom with the mouse wheel |
+| --- | --- |
+| ![Bedrock with the F3 menu](images/bedrock-f3.png) | ![Bedrock zoomed in on a village](images/bedrock-zoom.png) |
+| **More HUD, profiles and tools** | **Your own picture settings** |
+| ![Right Shift menu with HUD elements](images/bedrock-menu.png) | ![Picture page with brightness and colors](images/bedrock-picture.png) |
+
+See all changes on the [release page](../../releases/latest).
+
+## Overview
 
 | | Java Edition | Bedrock Edition |
 | --- | --- | --- |
@@ -16,7 +30,10 @@
 | **Rhino menus** | Yes | Start screen, pause menu and inventory |
 | **Right Shift menu and HUD** | Yes | Yes, as an overlay |
 | **Find add-ons** | Modrinth | CurseForge |
-| **FPS Boost, waypoints, cosmetics** | Yes | No |
+| **Waypoints** | Yes | In your own worlds, with a pack |
+| **Zoom and F3 menu** | Yes | Yes, F3 world data in your own worlds |
+| **Friends, chat, shared worlds** | Yes | No |
+| **FPS Boost, cosmetics** | Yes | No |
 
 ## Launcher
 
@@ -55,7 +72,9 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 | --- | --- |
 | ![Rhino menu with modules](images/menu.png) | ![Title screen](images/title.png) |
 | **Shop in the game** | **Cosmetics** |
-| ![Cosmetics shop in the game](images/shop-ingame.png) | ![Player with wings, crown, cape and flame aura](images/cosmetics.png) |
+| ![Cosmetics shop with trails in the game](images/shop-ingame.png) | ![Player with wings, crown, cape and flame aura](images/cosmetics.png) |
+
+![Player running with a rainbow trail](images/trail.png)
 
 Some servers do not allow waypoints or certain modules. Please check their rules first.
 
@@ -63,34 +82,48 @@ Some servers do not allow waypoints or certain modules. Please check their rules
 
 RhinoClient also starts Minecraft for Windows and manages its packs and worlds.
 
+![Bedrock with HUD, compass and waypoints](images/bedrock-hud.png)
+
 - **Rhino menus:** start screen, pause menu, inventory and buttons in the Rhino look
-- **Right Shift menu and HUD:** keystrokes, CPS, clock, playtime, stopwatch, CPU and RAM, a note and your own crosshair. Move everything where you want it
+- **Right Shift menu and HUD:** 33 HUD elements such as keystrokes, CPS, clock, coordinates and armor. Move everything where you want it and save it as a profile
+- **Waypoints:** save places in your own worlds, with compass, arrows and your last death point
+- **Picture:** brightness, contrast, colors, warm light and cinema bars
+- **Tools:** timer, break reminder, to-do list, calculator, music keys and server ping
+- **Crosshair:** eight shapes, rainbow and a click effect
+- **Zoom:** hold C to zoom in and use the mouse wheel to get closer, with your own key and strength
+- **F3 menu:** looks like the one in Java Edition, with coordinates, chunk, direction, biome, light, time and the block you look at, in your own worlds
 - **Packs and worlds:** import `.mcpack`, `.mcaddon` and `.mcworld` files by drag and drop and choose the packs for each world
 - **Add-ons:** search CurseForge and import your downloads with one click
 
 | Bedrock page in the launcher | Start screen |
 | --- | --- |
 | ![Bedrock page with worlds](images/bedrock.png) | ![Bedrock start screen in the Rhino look](images/bedrock-start.png) |
-| **Right Shift menu** | **Pause menu and HUD** |
-| ![Right Shift menu with HUD modules](images/bedrock-menu.png) | ![Bedrock pause menu with the HUD](images/bedrock-pause.png) |
+
+![Bedrock pause menu in the Rhino look](images/bedrock-pause.png)
 
 Turn on **Rhino-Menüs** and **Rechts-Shift-Menü und HUD** on the Bedrock page before you start the game. Both are off by default.
 
 - The HUD needs the launcher to stay open. Minimized is fine.
 - The Play and Settings screens keep their normal look, because packs cannot change them.
-- FPS, ping and coordinates are not available in the Bedrock HUD.
+- The zoom enlarges the picture of the game, so the crosshair and your hand get bigger too. The picture stays on your PC and is not saved.
+- The world data in the F3 menu needs the pack **Rhino F3**. Turn it on for a world under **Packs**. Minecraft usually stops giving achievements in that world, permanently.
+- Waypoints and the HUD groups World and Player (health, armor, effects and more) need this pack too.
+- Brightness and colors apply to all screens while Bedrock is in front.
+- FPS are not available. The server ping asks the server address you enter. On servers and in friends' worlds, F3 only shows data about your PC.
 
 ## Installation
 
-Download the file for your system from the [latest release](../../releases/latest):
+Click the file for your system to download it:
 
-| System | File |
-| --- | --- |
-| Windows 10 or 11 (64-bit) | `RhinoClient-Setup.exe` |
-| Mac with Apple chip | `RhinoClient-Mac-arm64.dmg` |
-| Mac with Intel processor (experimental) | `RhinoClient-Mac-x64.dmg` |
-| Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | `RhinoClient-Linux.deb` |
-| Other Linux systems (64-bit Intel or AMD) | `RhinoClient-Linux.AppImage` |
+| System | File | Version |
+| --- | --- | --- |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.3.0/RhinoClient-Setup.exe) | 1.3.0 |
+| Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
+| Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
+| Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
+| Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
+
+Version 1.3.0 is for Windows, because almost everything new is for Bedrock Edition. On Mac and Linux, please use 1.2.0 for now. It has everything for Java Edition except the small zoom fix.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
