@@ -6,21 +6,29 @@
 
 <p align="center"><a href="#installation"><b>Download RhinoClient</b></a></p>
 
-<p align="center"><a href="#new-in-160">New in 1.6.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
+<p align="center"><a href="#new-in-170">New in 1.7.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
 
 ![Home screen of RhinoClient](images/home.png)
 
-## New in 1.6.0
+## New in 1.7.0
 
-**Macros:** put up to five chat commands or messages on one key.
+**Emotes:** press G and wave, dance or high-five a friend. Other RhinoClient players see it too.
 
-![Macro editor with three lines on the key G](images/macro.png)
+![Wave, dance, floss, high five and hug](images/emotes.webp)
 
-**Clips:** press F8 to save the last seconds of your game as a video, in Java and Bedrock Edition on Windows.
+**Quests and season pass:** three new quests every day, 30 season tiers every month and 19 badges for your profile.
 
-**A better shop:** pictures, search, filters and sorting, and you can try on several items at once.
+![Season pass in the launcher](images/season.png)
 
-See all changes on the [release page](../../releases/latest).
+**Groups and gifts:** chat with several friends, meet on a server with one click and give them coins or cosmetics.
+
+![Group chat with a server to join](images/group.png)
+
+**Chat windows:** put private messages in their own window, add tabs and search the chat.
+
+![Normal chat and a separate window for private messages](images/chat.png)
+
+**Also new:** server preview, statistics, picture gallery, clip cutting, HUD profiles per server and a new loading screen. See all changes on the [release page](../../releases/latest).
 
 ## Overview
 
@@ -32,7 +40,8 @@ See all changes on the [release page](../../releases/latest).
 | **Find add-ons** | Modrinth | CurseForge |
 | **Waypoints** | Yes | In your own worlds, with a pack |
 | **Zoom and F3 menu** | Yes | Yes, F3 world data in your own worlds |
-| **Friends, chat, shared worlds** | Yes | No |
+| **Friends, groups, shared worlds** | Yes | No |
+| **Emotes, quests, season pass** | Yes | No |
 | **Clips** | Yes, on Windows | Yes |
 | **FPS Boost, cosmetics, macros** | Yes | No |
 
@@ -43,7 +52,9 @@ See all changes on the [release page](../../releases/latest).
 - **Modrinth browser:** find and install mods, shaders, resource packs and Fabric modpacks
 - **Performance settings:** memory and Java options, globally or per instance
 - **Live console:** colored game output with hints after a crash
-- **Clips:** save the last 15 to 120 seconds of your game as a video with one key, on Windows
+- **Clips:** save the last 15 to 120 seconds of your game as a video with one key, on Windows. Cut them and turn them into portrait videos for TikTok and Shorts
+- **Progress:** daily quests, season pass, badges and your playtime per day, world and server
+- **Pictures:** all your screenshots in one place, to view, copy or delete
 - **Themes:** your own colors, fonts, layout and background picture or video
 - **Updates:** the launcher tells you when a new version is out and installs it on Windows
 
@@ -52,6 +63,8 @@ See all changes on the [release page](../../releases/latest).
 | ![Instance with installed mods](images/instance.png) | ![Modrinth browser](images/discover.png) |
 | **Cosmetics shop** | **Design your launcher** |
 | ![Cosmetics shop in the launcher](images/shop.png) | ![Theme settings](images/design.png) |
+| **Cut a clip** | **Statistics** |
+| ![Cutting a clip into a portrait video](images/trim.png) | ![Playtime per day, world and server](images/stats.png) |
 
 ## Java Edition
 
@@ -65,9 +78,13 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 - **Fullbright / Gamma:** bright caves and nights
 - **Waypoints:** press B to add one and M for the list, saved per world and server
 - **Macros:** chat commands and messages on a key, with pauses and your coordinates
-- **Profiles:** save your setup, share it as text or start with a preset
+- **Profiles:** save your setup, share it as text or start with a preset. RhinoClient can load a profile by itself on the servers you choose
+- **Chat:** tabs, search, extra windows, and a mark and sound when someone says your name
+- **Server preview:** see if a server is online, with players and ping, while you type its address
+- **Emotes:** 16 emotes, alone or with a friend, on a wheel you fill yourself
+- **Quests, season pass and badges:** earn coins and cosmetics by playing, and show up to three badges to your friends
 - **Cosmetics:** capes, wings, hats, auras, trails and pets in your own colors, paid with free daily coins. The shop also works when the RhinoClient server is offline. There is no real-money shop.
-- **Friends and chat:** add friends by name, see who is playing and write to them
+- **Friends and chat:** add friends by name, see who is playing and write to them, alone or in a group. Send coins and cosmetics as gifts
 - **Play together:** invite friends into your singleplayer world, no router setup needed
 - **RhinoClient badge:** the logo in the tab list and next to names shows who else uses RhinoClient, and you see their cosmetics
 - **Rhino+:** ask the owner for it in the game, it is free. It adds a badge with a plus, animated name colors, 16 extra cosmetics, particle effects and double daily coins
@@ -77,6 +94,8 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 | Rhino menu | Title screen |
 | --- | --- |
 | ![Rhino menu with modules](images/menu.png) | ![Title screen](images/title.png) |
+| **Server preview** | **Loading screen** |
+| ![Preview of a server in Direct Connection](images/server-preview.png) | ![Loading screen with the RhinoClient logo](images/loading.png) |
 | **Shop in the game** | **Cosmetics** |
 | ![Cosmetics shop in the game with search and pictures](images/shop-ingame.png) | ![Player with wings, crown, cape and flame aura](images/cosmetics.png) |
 
@@ -123,13 +142,13 @@ Click the file for your system to download it:
 
 | System | File | Version |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.6.0/RhinoClient-Setup.exe) | 1.6.0 |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.7.0/RhinoClient-Setup.exe) | 1.7.0 |
 | Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
 | Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
 | Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
 | Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
 
-Version 1.6.0 is for Windows first. The Mac and Linux files follow in January. Until then, please use 1.2.0 there.
+Version 1.7.0 is for Windows first. The Mac and Linux files follow in January. Until then, please use 1.2.0 there.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
@@ -154,7 +173,7 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - Clips are off by default. When you turn them on, the picture and sound of your game stay in memory until you press the clip key. The sound includes everything from your speakers, not your microphone. Clips are saved in your Videos folder and never uploaded.
 - The Bedrock HUD only reads the keys it needs while Bedrock is in front. Key presses are not saved or sent anywhere.
 
-**Shop server:** Coins and cosmetics are stored on your computer. When the RhinoClient server is online, the launcher syncs them with it through Cloudflare. Codes work without it.
+**Shop server:** Coins and cosmetics are stored on your computer. When the RhinoClient server is online, the launcher syncs them with it through Cloudflare. Codes work without it. Your statistics, quests and season progress stay on your computer.
 
 - When you start the game, RhinoClient signs you in there. Mojang confirms your account, your password and Minecraft access token are never sent to the server.
 - The server stores your Minecraft account ID and name, coins, the days you play in a row, purchases, worn cosmetics, redeemed codes and a log of recent shop activity.
@@ -164,6 +183,9 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 
 - It stores your Minecraft account ID, friends, requests, worn cosmetics and their colors, when you last played and the last 200 messages per friend for up to 30 days.
 - The chat is not end-to-end encrypted, so the operator of the service could read it. Removing a friend deletes the chat.
+- For groups it stores the name, the members, the last 200 messages for up to 30 days and the server address someone shares. All members can read them.
+- For gifts it stores who gave what to whom and when. Badges you pin are visible to your friends.
+- Emotes are sent to RhinoClient players near you and are not stored.
 - It also remembers which codes you redeemed, who has Rhino+ or the OG badge, name styles, open Rhino+ requests with their message, and the account IDs of players who get a personal discount.
 - When you invite a friend into your world, your two computers connect directly and learn each other's IP address. If that fails, the connection goes through the service. Only friends you invite can join this way. Minecraft also opens the world to players in your local network.
 - Other RhinoClient players can see whether you are playing and whether you have Rhino+. Turn off the module "Friends and chat" to disconnect.
