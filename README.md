@@ -6,19 +6,21 @@
 
 <p align="center"><a href="#installation"><b>Download RhinoClient</b></a></p>
 
-<p align="center"><a href="#new-in-130">New in 1.3.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
+<p align="center"><a href="#new-in-150">New in 1.5.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
 
 ![Home screen of RhinoClient](images/home.png)
 
-## New in 1.3.0
+## New in 1.5.0
 
-Bedrock Edition gets much closer to Java Edition:
+**Pets for your shoulder:** slime, bee, ghost, mini rhino and baby dragon. The slime changes with its color, red turns into magma.
 
-| F3 menu like in Java Edition | Zoom with the mouse wheel |
-| --- | --- |
-| ![Bedrock with the F3 menu](images/bedrock-f3.png) | ![Bedrock zoomed in on a village](images/bedrock-zoom.png) |
-| **More HUD, profiles and tools** | **Your own picture settings** |
-| ![Right Shift menu with HUD elements](images/bedrock-menu.png) | ![Picture page with brightness and colors](images/bedrock-picture.png) |
+![Slime pet in eight colors](images/slimes.png)
+
+**Your own menu and HUD design:** five designs, with your colors for background, buttons, text and borders.
+
+![Menu designs Flat, Neon, Block and Gradient](images/menu-designs.png)
+
+**Fullbright / Gamma:** see in caves and at night, with a gamma slider up to 1500 %.
 
 See all changes on the [release page](../../releases/latest).
 
@@ -43,6 +45,7 @@ See all changes on the [release page](../../releases/latest).
 - **Performance settings:** memory and Java options, globally or per instance
 - **Live console:** colored game output with hints after a crash
 - **Themes:** your own colors, fonts, layout and background picture or video
+- **Updates:** the launcher tells you when a new version is out and installs it on Windows
 
 | Manage an instance | Discover mods |
 | --- | --- |
@@ -57,14 +60,16 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 ![HUD and waypoints in the game](images/hud.png)
 
 - **Rhino menu:** press Right Shift for all HUD, game, visual and performance modules, each with its own settings and hotkey
-- **HUD:** move and resize every element, with your own colors
+- **HUD:** move and resize every element, with your own colors and five designs
+- **Menu design:** change the shape, colors and opacity of all menus
+- **Fullbright / Gamma:** bright caves and nights
 - **Waypoints:** press B to add one and M for the list, saved per world and server
 - **Profiles:** save your setup, share it as text or start with a preset
-- **Cosmetics:** capes, wings, hats, auras and trails, paid with free daily coins. The shop also works when the RhinoClient server is offline. There is no real-money shop.
+- **Cosmetics:** capes, wings, hats, auras, trails and pets in your own colors, paid with free daily coins. The shop also works when the RhinoClient server is offline. There is no real-money shop.
 - **Friends and chat:** add friends by name, see who is playing and write to them
 - **Play together:** invite friends into your singleplayer world, no router setup needed
 - **RhinoClient badge:** the logo in the tab list and next to names shows who else uses RhinoClient, and you see their cosmetics
-- **Rhino+:** ask the owner for it in the game, it is free. It adds a badge with a plus, animated name colors, 10 extra cosmetics, particle effects and double daily coins
+- **Rhino+:** ask the owner for it in the game, it is free. It adds a badge with a plus, animated name colors, 16 extra cosmetics, particle effects and double daily coins
 - **Switch account:** change between your Microsoft accounts from the title screen, Minecraft restarts for it
 - **Restyled menus:** title screen, inventories and options in the Rhino look
 
@@ -117,13 +122,13 @@ Click the file for your system to download it:
 
 | System | File | Version |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.3.0/RhinoClient-Setup.exe) | 1.3.0 |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.5.0/RhinoClient-Setup.exe) | 1.5.0 |
 | Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
 | Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
 | Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
 | Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
 
-Version 1.3.0 is for Windows, because almost everything new is for Bedrock Edition. On Mac and Linux, please use 1.2.0 for now. It has everything for Java Edition except the small zoom fix.
+Version 1.5.0 is for Windows first. The Mac and Linux files follow in January. Until then, please use 1.2.0 there.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
@@ -143,7 +148,7 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - You can play through the official Minecraft Launcher. RhinoClient adds a profile there after asking for permission. On Linux, the Flatpak version of that launcher is not supported.
 - Direct sign-in uses Microsoft's own sign-in page (OAuth device code flow). It becomes available once Mojang has approved the app. RhinoClient never sees your password.
 - Sign-in tokens are stored encrypted on your own computer.
-- RhinoClient connects to Microsoft, Mojang, Fabric and Modrinth to sign you in and to load game files and content.
+- RhinoClient connects to Microsoft, Mojang, Fabric and Modrinth to sign you in and to load game files and content. At startup it asks GitHub whether a new version is out.
 - The Bedrock add-on search goes through the RhinoClient server or opens the CurseForge website.
 - The Bedrock HUD only reads the keys it needs while Bedrock is in front. Key presses are not saved or sent anywhere.
 
@@ -155,9 +160,9 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 
 **Friends, chat, codes, shared worlds and badge:** these use a small RhinoClient service at Cloudflare. It proves your account with a key signed by Mojang and never sees your password or access token.
 
-- It stores your Minecraft account ID, friends, requests, worn cosmetics, when you last played and the last 200 messages per friend for up to 30 days.
+- It stores your Minecraft account ID, friends, requests, worn cosmetics and their colors, when you last played and the last 200 messages per friend for up to 30 days.
 - The chat is not end-to-end encrypted, so the operator of the service could read it. Removing a friend deletes the chat.
-- It also remembers which codes you redeemed, who has Rhino+ and their name style, open Rhino+ requests with their message, and the account IDs of players who get a personal discount.
+- It also remembers which codes you redeemed, who has Rhino+ or the OG badge, name styles, open Rhino+ requests with their message, and the account IDs of players who get a personal discount.
 - When you invite a friend into your world, your two computers connect directly and learn each other's IP address. If that fails, the connection goes through the service. Only friends you invite can join this way. Minecraft also opens the world to players in your local network.
 - Other RhinoClient players can see whether you are playing and whether you have Rhino+. Turn off the module "Friends and chat" to disconnect.
 
