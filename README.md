@@ -6,23 +6,19 @@
 
 <p align="center"><a href="#installation"><b>Download RhinoClient</b></a></p>
 
-<p align="center"><a href="#new-in-150">New in 1.5.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
+<p align="center"><a href="#new-in-160">New in 1.6.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
 
 ![Home screen of RhinoClient](images/home.png)
 
-## New in 1.5.0
+## New in 1.6.0
 
-**Pets for your shoulder:** slime, bee, ghost, mini rhino and baby dragon. The slime changes with its color, red turns into magma.
+**Macros:** put up to five chat commands or messages on one key.
 
-![Slime pet in eight colors](images/slimes.png)
+![Macro editor with three lines on the key G](images/macro.png)
 
-**Your own menu and HUD design:** five designs, with your colors for background, buttons, text and borders.
+**Clips:** press F8 to save the last seconds of your game as a video, in Java and Bedrock Edition on Windows.
 
-![Menu designs Flat, Neon, Block and Gradient](images/menu-designs.png)
-
-**Fullbright / Gamma:** see in caves and at night, with a gamma slider up to 1500 %.
-
-**1.5.2** fixes menus and the HUD at different GUI scales, and a shop that could hang while loading.
+**A better shop:** pictures, search, filters and sorting, and you can try on several items at once.
 
 See all changes on the [release page](../../releases/latest).
 
@@ -37,7 +33,8 @@ See all changes on the [release page](../../releases/latest).
 | **Waypoints** | Yes | In your own worlds, with a pack |
 | **Zoom and F3 menu** | Yes | Yes, F3 world data in your own worlds |
 | **Friends, chat, shared worlds** | Yes | No |
-| **FPS Boost, cosmetics** | Yes | No |
+| **Clips** | Yes, on Windows | Yes |
+| **FPS Boost, cosmetics, macros** | Yes | No |
 
 ## Launcher
 
@@ -46,6 +43,7 @@ See all changes on the [release page](../../releases/latest).
 - **Modrinth browser:** find and install mods, shaders, resource packs and Fabric modpacks
 - **Performance settings:** memory and Java options, globally or per instance
 - **Live console:** colored game output with hints after a crash
+- **Clips:** save the last 15 to 120 seconds of your game as a video with one key, on Windows
 - **Themes:** your own colors, fonts, layout and background picture or video
 - **Updates:** the launcher tells you when a new version is out and installs it on Windows
 
@@ -66,6 +64,7 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 - **Menu design:** change the shape, colors and opacity of all menus
 - **Fullbright / Gamma:** bright caves and nights
 - **Waypoints:** press B to add one and M for the list, saved per world and server
+- **Macros:** chat commands and messages on a key, with pauses and your coordinates
 - **Profiles:** save your setup, share it as text or start with a preset
 - **Cosmetics:** capes, wings, hats, auras, trails and pets in your own colors, paid with free daily coins. The shop also works when the RhinoClient server is offline. There is no real-money shop.
 - **Friends and chat:** add friends by name, see who is playing and write to them
@@ -79,11 +78,11 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 | --- | --- |
 | ![Rhino menu with modules](images/menu.png) | ![Title screen](images/title.png) |
 | **Shop in the game** | **Cosmetics** |
-| ![Cosmetics shop with trails in the game](images/shop-ingame.png) | ![Player with wings, crown, cape and flame aura](images/cosmetics.png) |
+| ![Cosmetics shop in the game with search and pictures](images/shop-ingame.png) | ![Player with wings, crown, cape and flame aura](images/cosmetics.png) |
 
 ![Player running with a rainbow trail](images/trail.png)
 
-Some servers do not allow waypoints or certain modules. Please check their rules first.
+Some servers do not allow waypoints, macros or certain modules. Please check their rules first.
 
 ## Bedrock Edition
 
@@ -124,13 +123,13 @@ Click the file for your system to download it:
 
 | System | File | Version |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.5.2/RhinoClient-Setup.exe) | 1.5.2 |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.6.0/RhinoClient-Setup.exe) | 1.6.0 |
 | Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
 | Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
 | Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
 | Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
 
-Version 1.5.2 is for Windows first. The Mac and Linux files follow in January. Until then, please use 1.2.0 there.
+Version 1.6.0 is for Windows first. The Mac and Linux files follow in January. Until then, please use 1.2.0 there.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
@@ -152,6 +151,7 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - Sign-in tokens are stored encrypted on your own computer.
 - RhinoClient connects to Microsoft, Mojang, Fabric and Modrinth to sign you in and to load game files and content. At startup it asks GitHub whether a new version is out.
 - The Bedrock add-on search goes through the RhinoClient server or opens the CurseForge website.
+- Clips are off by default. When you turn them on, the picture and sound of your game stay in memory until you press the clip key. The sound includes everything from your speakers, not your microphone. Clips are saved in your Videos folder and never uploaded.
 - The Bedrock HUD only reads the keys it needs while Bedrock is in front. Key presses are not saved or sent anywhere.
 
 **Shop server:** Coins and cosmetics are stored on your computer. When the RhinoClient server is online, the launcher syncs them with it through Cloudflare. Codes work without it.
