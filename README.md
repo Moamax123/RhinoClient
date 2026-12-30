@@ -6,23 +6,17 @@
 
 <p align="center"><a href="#installation"><b>Download RhinoClient</b></a></p>
 
-<p align="center"><a href="#new-in-190">New in 1.9.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
+<p align="center"><a href="#new-in-1100">New in 1.10.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
 
 ![Home screen of RhinoClient](images/home.png)
 
-## New in 1.9.0
+## New in 1.10.0
 
-**Parties:** play with up to 8 friends. You see their health and server, share a party chat and follow them to another server with one key.
+**Pictures and clips in the chat:** send your screenshots and clips to friends, groups and your party without leaving the game. Pick up to 10 at once, add a text, or drop files from your PC onto the chat.
 
-![Party with health and server of a friend](images/party.png)
+**Reactions, replies and deleting:** right-click a message to react, answer or delete your own message for everyone.
 
-**Profile page:** your figure, playtime, badges and favorite outfit. Your friends can open it, and you can hide your playtime.
-
-![Profile page in the game](images/profile.png)
-
-**10 languages:** the launcher and the game now speak German, English, Spanish, French, Italian, Dutch, Polish, Portuguese, Turkish and Russian.
-
-**Also new:** saved outfits, music display, shared waypoints, limited event items and help after a crash.
+**Also new:** previews for clips, and you see when a friend is typing or has read your message. You can turn that off.
 
 See all changes on the [release page](../../releases/latest).
 
@@ -83,7 +77,7 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 - **Emotes:** 26 emotes, alone or with a friend, on a wheel you fill yourself
 - **Quests, season pass and badges:** earn coins and cosmetics by playing, and show up to three badges to your friends
 - **Cosmetics:** capes, wings, hats, auras, trails and pets in your own colors, paid with free daily coins. Bundles cost less than buying each part. The shop also works when the RhinoClient server is offline. There is no real-money shop.
-- **Friends and chat:** add friends by name, see who is playing and write to them, alone or in a group. Send coins and cosmetics as gifts, and share your screenshots and clips
+- **Friends and chat:** add friends by name, see who is playing and write to them, alone or in a group. Send screenshots and clips, react, reply, and give coins and cosmetics as gifts
 - **Parties:** up to 8 friends with health, server and their own chat. Follow them to another server with one key
 - **Profile page:** your figure, playtime, badges and favorite outfit, visible to your friends
 - **Play together:** invite friends into your singleplayer world, no router setup needed
@@ -143,13 +137,13 @@ Click the file for your system to download it:
 
 | System | File | Version |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.9.0/RhinoClient-Setup.exe) | 1.9.0 |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.10.0/RhinoClient-Setup.exe) | 1.10.0 |
 | Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
 | Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
 | Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
 | Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
 
-Version 1.9.0 is for Windows first. The Mac and Linux files follow in January. Until then, please use 1.2.0 there.
+Version 1.10.0 is for Windows first. The Mac and Linux files follow later. Until then, please use 1.2.0 there.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
@@ -187,7 +181,8 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - The chat is not end-to-end encrypted, so the operator of the service could read it. Removing a friend deletes the chat.
 - For groups it stores the name, the members, the last 200 messages for up to 30 days and the server address someone shares. All members can read them.
 - For gifts it stores who gave what to whom and when. Badges you pin are visible to your friends.
-- Pictures and clips you send to a friend are stored there until your friend saves or deletes them, for up to 7 days. They are not end-to-end encrypted, so the operator of the service could see them.
+- It also stores reactions, replies and whether a friend has read your message. If you turn off read and typing status, your friends do not see it. Typing status is only passed on. Messages you delete are removed for everyone.
+- Pictures and clips you send are stored there with a small preview until everyone in the chat has saved or deleted them, for up to 7 days. They are not end-to-end encrypted, so the operator of the service could see them.
 - For parties it stores who is in them until you leave or stop playing for 30 minutes. Party chat, health, server address and shared spots are only passed on to your friends and are not stored.
 - For your profile page it stores your playtime, finished badges, days in a row and favorite outfit. Only friends can see it. If you hide your playtime, it is not sent.
 - For the shop statistics it counts per day how often each item is bought, for up to 400 days. Who bought it is not stored.
