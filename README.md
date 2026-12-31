@@ -6,19 +6,19 @@
 
 <p align="center"><a href="#installation"><b>Download RhinoClient</b></a></p>
 
-<p align="center"><a href="#new-in-1110">New in 1.11.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
+<p align="center"><a href="#new-in-1120">New in 1.12.0</a> · <a href="#launcher">Launcher</a> · <a href="#java-edition">Java Edition</a> · <a href="#bedrock-edition">Bedrock Edition</a> · <a href="#installation">Installation</a> · <a href="#sign-in-and-privacy">Privacy</a></p>
 
 ![Home screen of RhinoClient](images/home.png)
 
-## New in 1.11.0
+## New in 1.12.0
 
-**Skins:** collect skins, add one from a file or from a player's name, and put it on in the game or the launcher.
+**Play together:** voice chat in parties, tournaments, party goals, and dates with a reminder.
 
-**More for the chat:** voice messages with text, coordinates you can turn into waypoints, polls, pinned messages and your own status.
+**Share an instance:** one code gives your friend the same version, mods and settings.
 
-**Mini games:** Tic Tac Toe, Four in a Row, Reversi, Battleship and Rock, Paper, Scissors, against friends or the computer.
+**Create:** your own capes, a clip editor with text, music and slow motion, and build plans shown in your world.
 
-**Also new:** recent deaths with everything you were carrying, chest search, build calculator, weekly leaderboard, your year in review, and 25 new cosmetics.
+**Also new:** a mod check before the game starts, and 22 new cosmetics.
 
 See all changes on the [release page](../../releases/latest).
 
@@ -39,12 +39,13 @@ See all changes on the [release page](../../releases/latest).
 
 ## Launcher
 
-- **Instances:** separate worlds, mods and settings for every setup, with backups, export and playtime
+- **Instances:** separate worlds, mods and settings for every setup, with backups, export and playtime. Share one with a friend through a code
 - **Rhino FPS Boost:** one click sets up Fabric with Sodium, Lithium, FerriteCore, EntityCulling and ImmediatelyFast
 - **Modrinth browser:** find and install mods, shaders, resource packs and Fabric modpacks
 - **Performance settings:** memory and Java options, globally or per instance
+- **Mod check:** before the game starts, RhinoClient finds missing or clashing mods and can often fix them
 - **Live console and crash help:** colored game output. After a crash, RhinoClient names the mod that probably caused it and can turn it off
-- **Clips:** save the last 15 to 120 seconds of your game as a video with one key, on Windows. Cut them and turn them into portrait videos for TikTok and Shorts
+- **Clips:** save the last 15 to 120 seconds of your game as a video with one key, on Windows. Cut them, add text, music and slow motion, and turn them into portrait videos for TikTok and Shorts
 - **Progress:** daily quests, season pass, badges and your playtime per day, world and server
 - **Pictures:** all your screenshots in one place, to view, copy, delete or send to a friend
 - **Languages:** German, English, Spanish, French, Italian, Dutch, Polish, Portuguese, Turkish and Russian
@@ -76,19 +77,21 @@ The in-game client is a Fabric mod for Minecraft: Java Edition 26.4.1. RhinoClie
 - **Server preview:** see if a server is online, with players and ping, while you type its address
 - **Recent deaths:** where you died and what you were carrying, including what was inside shulker boxes and bundles
 - **Chest search and build calculator:** find items in chests you have opened in your own worlds, and see which materials you still need
-- **Mini games:** five games against friends or the computer
+- **Build plans:** see files from Litematica, WorldEdit and structure blocks as a see-through model in your world
+- **Mini games:** five games against friends or the computer, and tournaments for 4 or 8 players
 - **Skins:** keep a collection and change your skin without leaving the game
 - **Outfits:** save up to 12 looks and switch between them with U
 - **Music:** shows the song playing on your PC, with keys for pause and skip, on Windows
 - **Emotes:** 26 emotes, alone or with a friend, on a wheel you fill yourself
 - **Quests, season pass and badges:** earn coins and cosmetics by playing, and show up to three badges to your friends
 - **Cosmetics:** capes, wings, hats, auras, trails and pets in your own colors, paid with free daily coins. Bundles cost less than buying each part. The shop also works when the RhinoClient server is offline. There is no real-money shop.
-- **Friends and chat:** add friends by name, see who is playing and write to them, alone or in a group. Send screenshots, clips, voice messages, coordinates and polls, react, reply, and give coins and cosmetics as gifts
-- **Parties:** up to 8 friends with health, server and their own chat. Follow them to another server with one key
+- **Your own capes:** paint one or upload a picture in the launcher. Others see it after the owner has approved it
+- **Friends and chat:** add friends by name, see who is playing and write to them, alone or in a group. Send screenshots, clips, voice messages, coordinates, polls and dates, react, reply, and give coins and cosmetics as gifts
+- **Parties:** up to 8 friends with health, server, their own chat, voice chat and shared goals. Follow them to another server with one key
 - **Profile page:** your figure, playtime, badges and favorite outfit, visible to your friends
 - **Play together:** invite friends into your singleplayer world, no router setup needed
 - **RhinoClient badge:** the logo in the tab list and next to names shows who else uses RhinoClient, and you see their cosmetics
-- **Rhino+:** ask the owner for it in the game, it is free. It adds a badge with a plus, animated name colors, 24 extra cosmetics, particle effects and double daily coins
+- **Rhino+:** ask the owner for it in the game, it is free. It adds a badge with a plus, animated name colors, 25 extra cosmetics, particle effects and double daily coins
 - **Switch account:** change between your Microsoft accounts from the title screen, Minecraft restarts for it
 - **Restyled menus:** title screen, inventories and options in the Rhino look
 
@@ -143,13 +146,13 @@ Click the file for your system to download it:
 
 | System | File | Version |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.11.0/RhinoClient-Setup.exe) | 1.11.0 |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.12.0/RhinoClient-Setup.exe) | 1.12.0 |
 | Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
 | Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
 | Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
 | Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
 
-Version 1.11.0 is for Windows first. The Mac and Linux files follow later. Until then, please use 1.2.0 there.
+Version 1.12.0 is for Windows first. The Mac and Linux files follow later. Until then, please use 1.2.0 there.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
@@ -173,6 +176,7 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - The Bedrock add-on search goes through the RhinoClient server or opens the CurseForge website.
 - Clips are off by default. When you turn them on, the picture and sound of your game stay in memory until you press the clip key. The sound includes everything from your speakers, not your microphone. Clips are saved in your Videos folder. They are only uploaded when you send one to a friend.
 - The music display reads title, artist and progress from Windows. They stay on your PC.
+- Voice chat: the sound goes encrypted and directly between the computers in the call, and RhinoClient does not record it. The others in the call can see your IP address. To find your own address, the launcher asks a Cloudflare server. The microphone is only used while you are in the call.
 - Voice messages: the microphone is only on while you record. Turning them into text happens on your PC. It needs a one-time download from GitHub and Hugging Face, which RhinoClient asks you about first.
 - Skins: your collection stays on your PC. When you put a skin on, it goes straight to Mojang. For a player's skin, RhinoClient asks Mojang for that name.
 - Recent deaths and remembered chests stay on your PC.
@@ -196,6 +200,10 @@ You need your own copy of Minecraft: Java Edition, or Minecraft for Windows if y
 - It also stores reactions, replies and whether a friend has read your message. If you turn off read and typing status, your friends do not see it. Typing status is only passed on. Messages you delete are removed for everyone.
 - Pictures, clips and voice messages you send are stored there with a small preview until everyone in the chat has saved or deleted them, for up to 7 days. They are not end-to-end encrypted, so the operator of the service could see them.
 - For parties it stores who is in them until you leave or stop playing for 30 minutes. Party chat, health, server address and shared spots are only passed on to your friends and are not stored.
+- For voice chat it only passes on who is in the call and the connection details. The sound does not go through it.
+- It stores dates with the answers until 30 days after they start, tournaments for up to 14 days, and party goals with everyone's share for up to 7 days.
+- When you share an instance, it stores the name, the list of mods, shaders and resource packs, and your settings if you include them, for 30 days. Anyone with the code can open it.
+- When you ask for approval of your own cape, it stores the picture with your account ID until you delete it. The owner sees it, and after approval all RhinoClient players can. Rejected capes are deleted after 60 days.
 - For your profile page it stores your playtime, finished badges, days in a row and favorite outfit. Only friends can see it. If you hide your playtime, it is not sent.
 - For the shop statistics it counts per day how often each item is bought, for up to 400 days. Who bought it is not stored.
 - Emotes are sent to RhinoClient players near you and are not stored.
