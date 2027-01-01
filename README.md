@@ -146,13 +146,13 @@ Click the file for your system to download it:
 
 | System | File | Version |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.12.0/RhinoClient-Setup.exe) | 1.12.0 |
+| Windows 10 or 11 (64-bit) | [`RhinoClient-Setup.exe`](https://github.com/Moamax123/RhinoClient/releases/download/v1.12.1/RhinoClient-Setup.exe) | 1.12.1 |
 | Mac with Apple chip | [`RhinoClient-Mac-arm64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-arm64.dmg) | 1.2.0 |
 | Mac with Intel processor (experimental) | [`RhinoClient-Mac-x64.dmg`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Mac-x64.dmg) | 1.2.0 |
 | Ubuntu, Debian, Linux Mint (64-bit Intel or AMD) | [`RhinoClient-Linux.deb`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.deb) | 1.2.0 |
 | Other Linux systems (64-bit Intel or AMD) | [`RhinoClient-Linux.AppImage`](https://github.com/Moamax123/RhinoClient/releases/download/v1.2.0/RhinoClient-Linux.AppImage) | 1.2.0 |
 
-Version 1.12.0 is for Windows first. The Mac and Linux files follow later. Until then, please use 1.2.0 there.
+Version 1.12.1 is for Windows first. The Mac and Linux files follow later. Until then, please use 1.2.0 there.
 
 RhinoClient is not signed with a paid certificate yet, so your system may warn you the first time:
 
